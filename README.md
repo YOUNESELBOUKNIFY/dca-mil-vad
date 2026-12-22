@@ -1,11 +1,11 @@
 # Video Anomaly Detection with DC Programming
 
-📄 [Paper (PDF)](https://drive.google.com/file/d/18N_NlkIA21HuNmQC8x-gD7DO0lr3hrhw/view?usp=sharing)
+📄 [Documentation (PDF)](https://drive.google.com/file/d/18N_NlkIA21HuNmQC8x-gD7DO0lr3hrhw/view?usp=sharing)
 
 Detect anomalies in surveillance videos (UCF-Crime) using only one label per video.
 The MIL ranking loss is written as a difference of convex functions and trained with **DCA**.
 
-![Overview](images/architecture_en.png)
+![Overview](images/architecture_v2.png)
 
 ## Results
 
