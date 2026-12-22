@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+data/
+resultats_synthetiques/
+*.npy
+*.zip
+.ipynb_checkpoints/
